@@ -1,25 +1,20 @@
-
-# Visual Studio
+# Visual Studio local cache & user settings
 .vs/
-*.user
 *.suo
+*.user
+*.userosscache
 *.sln.docstates
 
-# Build folders
+# Build results & compiled binaries
+[Dd]ebug/
+[Rr]elease/
 x64/
 x86/
-Debug/
-Release/
 [Bb]in/
 [Oo]bj/
-
-# Compiled files
 *.exe
-*.dll
 *.obj
 *.pdb
 *.ilk
-
-# Temporary files
-*.tmp
-*.log
+*.pch
+*.ipch
