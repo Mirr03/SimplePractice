@@ -80,7 +80,7 @@ int main()
 	{
 		std::cout << "The average of these numbers is: " << average << std::endl;
 	}
-	else if (count == 1) 
+	else
 	{
 		std::cout << "The average of this number is: " << average << std::endl;
 	}
